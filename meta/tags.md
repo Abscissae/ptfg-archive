@@ -225,6 +225,8 @@ Hypnosis
 Contagious
 Viral
 Implied TF
+UDTF
+: Upside down transformation
 
 # Relationship to other universes
 
